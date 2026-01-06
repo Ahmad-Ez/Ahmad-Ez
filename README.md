@@ -12,9 +12,10 @@ Currently, I am leveraging my clinical experience to build privacy-first softwar
 
 * **🌱 ClimaTech:** (Co-Founder) Building IoT-driven solutions for smart farming and carbon capture in Egypt.
     * *Live Site:* [climatech-eg.com](https://climatech-eg.com/)
-    * *Stack:* Next.js, Django, IoT (ESP32/PlatformIO).
+    * *Stack:* Next.js for the live site (private repo)
+
 * **🏥 Med2.0:** (Founder) Developing an AI-augmented, mobile-first EMR system for private clinics.
-    * *Focus:* Offline-first architecture, Local LLMs (Llama/Mistral), Patient Privacy.
+    * *Focus:* Offline-first architecture, Local LLMs, Patient Privacy.
 
 ---
 
@@ -38,4 +39,4 @@ Currently, I am leveraging my clinical experience to build privacy-first softwar
 
 ### 📫 Connect with Me
 * [LinkedIn](https://www.linkedin.com/in/ahmad-ez-olwan/)
-* [Portfolio / ClimaTech](https://climatech-eg.com/)
+* [Portfolio / ClimaTech](https://climatech-eg.com/about)
