@@ -14,9 +14,6 @@ Currently, I am leveraging my clinical experience to build privacy-first softwar
     * *Live Site:* [climatech-eg.com](https://climatech-eg.com/)
     * *Stack:* Next.js for the live site (private repo)
 
-* **🏥 Med2.0:** (Founder) Developing an AI-augmented, mobile-first EMR system for private clinics.
-    * *Focus:* Offline-first architecture, Local LLMs, Patient Privacy.
-
 ---
 
 ### 🛠️ Technical Arsenal
