@@ -6,6 +6,8 @@ I am a **Medical Doctor** and **Full-Stack Software Developer** bridging the gap
 
 Currently, I am leveraging my clinical experience to build privacy-first software that solves real-world operational problems in healthcare and agriculture.
 
+**Open to:** clinical AI evaluation and test harnesses · e-commerce and Odoo checkout/sync development
+
 ---
 
 ### 🚀 Current Ventures
@@ -39,4 +41,4 @@ Currently, I am leveraging my clinical experience to build privacy-first softwar
 
 ### 📫 Connect with Me
 * [LinkedIn](https://www.linkedin.com/in/ahmad-ez-olwan/)
-* [Portfolio / ClimaTech](https://climatech-eg.com/about)
+* [Portfolio](https://ahmadez-com.vercel.app)
