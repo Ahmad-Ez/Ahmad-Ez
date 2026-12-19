@@ -1,4 +1,4 @@
-# Hi there, I'm Dr. Ahmad Ez Aldin Olwan 👋
+# Hi there, I'm Dr. Ahmad Ez Aldin Olwan
 
 ### Family physician who builds and tests clinical software
 
