@@ -2,7 +2,7 @@
 
 ### Family physician who builds and tests clinical software
 
-I am a **Medical Doctor** and **Full-Stack Software Developer** bridging the gap between biological systems and digital architecture. My work focuses on **HealthTech** and **e-commerce with Odoo integration**, keeping online stores, stock and orders in sync with the ERP.
+I am a **Medical Doctor** and **Full-Stack Software Developer** bridging the gap between biological systems and digital architecture. My work focuses on **HealthTech** and **e-commerce with Odoo integration**.
 
 I bring clinical experience to building and testing healthcare software, and I build online stores whose orders, stock and payments stay reliably in sync with Odoo.
 
